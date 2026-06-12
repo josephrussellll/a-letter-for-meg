@@ -1,0 +1,1431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>For Meg ❤️</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        overflow-x: hidden;
+      }
+
+      /* ==================================
+   HERO SECTION
+================================== */
+
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+
+        background: linear-gradient(
+          135deg,
+          #fff6f8 0%,
+          #ffe3ea 40%,
+          #ffd5df 100%
+        );
+      }
+
+      /* Soft glow circles */
+
+      .glow {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(80px);
+      }
+
+      .glow1 {
+        width: 300px;
+        height: 300px;
+        background: #ff9ab0;
+        top: -100px;
+        left: -100px;
+        opacity: 0.4;
+      }
+
+      .glow2 {
+        width: 350px;
+        height: 350px;
+        background: #ffc1d3;
+        right: -100px;
+        bottom: -100px;
+        opacity: 0.4;
+      }
+
+      /* Floating Hearts */
+
+      .hearts {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .heart {
+        position: absolute;
+        color: rgba(255, 255, 255, 0.6);
+        animation: floatHeart linear infinite;
+      }
+
+      @keyframes floatHeart {
+        from {
+          transform: translateY(110vh) rotate(0deg);
+        }
+
+        to {
+          transform: translateY(-150px) rotate(360deg);
+        }
+      }
+
+      /* Content */
+
+      .hero-content {
+        position: relative;
+        z-index: 10;
+        max-width: 900px;
+        padding: 20px;
+      }
+
+      .hero-tag {
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        color: #c45f7b;
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+      }
+
+      .hero h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(4rem, 10vw, 8rem);
+        color: #6d2e46;
+        line-height: 0.95;
+      }
+
+      .hero h1 span {
+        display: block;
+        color: #d46a7e;
+      }
+
+      .hero-subtitle {
+        margin-top: 25px;
+        font-size: 1.2rem;
+        color: #555;
+        line-height: 1.8;
+        max-width: 650px;
+        margin-inline: auto;
+      }
+
+      .hero-date {
+        margin-top: 30px;
+        color: #d46a7e;
+        font-weight: 600;
+        letter-spacing: 3px;
+      }
+
+      .hero-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+
+        margin-top: 45px;
+
+        background: #d46a7e;
+        color: white;
+
+        text-decoration: none;
+
+        padding: 16px 34px;
+
+        border-radius: 999px;
+
+        transition: 0.35s ease;
+
+        font-weight: 500;
+
+        box-shadow: 0 15px 40px rgba(212, 106, 126, 0.25);
+      }
+
+      .hero-btn:hover {
+        transform: translateY(-4px) scale(1.03);
+
+        background: #c45672;
+      }
+
+      .scroll-indicator {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: #b55f76;
+        font-size: 0.9rem;
+        animation: bounce 2s infinite;
+      }
+
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateX(-50%) translateY(0);
+        }
+
+        50% {
+          transform: translateX(-50%) translateY(8px);
+        }
+      }
+
+      /* Mobile */
+
+      @media (max-width: 768px) {
+        .hero-subtitle {
+          font-size: 1rem;
+        }
+
+        .hero-btn {
+          padding: 14px 28px;
+        }
+      }
+
+      /* ==================================
+   CHAPTER 1
+================================== */
+
+      .chapter {
+        padding: 120px 20px;
+        background: #fffaf8;
+      }
+
+      .chapter-container {
+        max-width: 1000px;
+        margin: auto;
+      }
+
+      .chapter-label {
+        text-align: center;
+        color: #d46a7e;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        margin-bottom: 15px;
+        font-size: 0.9rem;
+      }
+
+      .chapter-title {
+        text-align: center;
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(3rem, 7vw, 5rem);
+        color: #6d2e46;
+        margin-bottom: 60px;
+      }
+
+      .story-card {
+        background: white;
+        border-radius: 30px;
+        padding: 50px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+      }
+
+      .story-card p {
+        font-size: 1.1rem;
+        line-height: 2;
+        margin-bottom: 20px;
+        color: #555;
+      }
+
+      .highlight-line {
+        font-size: 1.4rem !important;
+        color: #d46a7e !important;
+        font-weight: 600;
+        text-align: center;
+        margin-top: 30px;
+      }
+
+      .timeline {
+        margin-top: 70px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+
+      .timeline-item {
+        background: white;
+        padding: 30px;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        transition: 0.3s;
+      }
+
+      .timeline-item:hover {
+        transform: translateY(-8px);
+      }
+
+      .timeline-item span {
+        font-size: 2rem;
+      }
+
+      .timeline-item h3 {
+        margin-top: 15px;
+        color: #6d2e46;
+      }
+
+      .timeline-item p {
+        margin-top: 10px;
+        color: #666;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: 1s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 900px) {
+        .timeline {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .story-card {
+          padding: 35px;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .timeline {
+          grid-template-columns: 1fr;
+        }
+
+        .chapter {
+          padding: 90px 20px;
+        }
+
+        .story-card {
+          padding: 25px;
+        }
+
+        .story-card p {
+          font-size: 1rem;
+        }
+      }
+
+      /* ==================================
+   CHAPTER 2
+================================== */
+
+      .love-section {
+        background: linear-gradient(180deg, #fffaf8 0%, #fff3f6 100%);
+      }
+
+      .love-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin-top: 60px;
+      }
+
+      .flip-card {
+        height: 280px;
+        perspective: 1000px;
+      }
+
+      .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transition: transform 0.8s;
+        transform-style: preserve-3d;
+      }
+
+      .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-card.active-card .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-front,
+      .flip-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+
+        backface-visibility: hidden;
+
+        border-radius: 25px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+        padding: 30px;
+
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+      }
+
+      .flip-front {
+        background: white;
+      }
+
+      .flip-front {
+        font-size: 3rem;
+      }
+
+      .flip-front h3 {
+        margin-top: 15px;
+        font-size: 1.3rem;
+        color: #6d2e46;
+      }
+
+      .flip-back {
+        background: #d46a7e;
+        color: white;
+        transform: rotateY(180deg);
+        text-align: center;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 768px) {
+        .love-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .flip-card {
+          height: 240px;
+        }
+      }
+
+      /* ==================================
+   CHAPTER 3 - LIGHT EZEKIEL
+================================== */
+
+      .memory-section {
+        background: linear-gradient(180deg, #1b1b2e, #0f0f1a);
+        color: #fff;
+        padding: 140px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .memory-section .chapter-label {
+        color: #caa6ff;
+      }
+
+      .memory-section .chapter-title {
+        color: #ffffff;
+      }
+
+      .memory-card {
+        max-width: 800px;
+        margin: 60px auto 0;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 50px;
+        border-radius: 30px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        position: relative;
+        text-align: center;
+      }
+
+      .memory-card p {
+        font-size: 1.15rem;
+        line-height: 2;
+        color: #ddd;
+        margin-bottom: 18px;
+      }
+
+      .memory-line {
+        margin-top: 30px;
+        font-size: 1.4rem;
+        color: #caa6ff;
+        font-weight: 600;
+      }
+
+      /* Soft glowing orb */
+
+      .light-orb {
+        position: absolute;
+        top: -60px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 120px;
+        height: 120px;
+        background: radial-gradient(circle, #caa6ff, transparent 70%);
+        filter: blur(10px);
+        opacity: 0.8;
+        animation: glowPulse 3s infinite ease-in-out;
+      }
+
+      @keyframes glowPulse {
+        0%,
+        100% {
+          transform: translateX(-50%) scale(1);
+          opacity: 0.6;
+        }
+        50% {
+          transform: translateX(-50%) scale(1.3);
+          opacity: 1;
+        }
+      }
+
+      /* Keep reveal animation consistent */
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: 1s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 768px) {
+        .memory-card {
+          padding: 30px;
+        }
+
+        .memory-card p {
+          font-size: 1rem;
+        }
+      }
+
+      /* ==================================
+   CHAPTER 4 - JOURNEY
+================================== */
+
+      .journey-section {
+        background: #fffaf8;
+        padding: 140px 20px;
+      }
+
+      .journey-card {
+        max-width: 800px;
+        margin: 60px auto 0;
+        background: white;
+        padding: 50px;
+        border-radius: 30px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+        text-align: center;
+      }
+
+      .journey-card p {
+        font-size: 1.1rem;
+        line-height: 2;
+        color: #555;
+        margin-bottom: 18px;
+      }
+
+      .journey-line {
+        margin-top: 25px;
+        font-size: 1.3rem;
+        color: #d46a7e;
+        font-weight: 600;
+      }
+
+      /* Milestones */
+
+      .milestones {
+        max-width: 900px;
+        margin: 80px auto 0;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+      }
+
+      .milestone {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        background: white;
+        padding: 25px 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        transition: 0.3s ease;
+      }
+
+      .milestone:hover {
+        transform: translateX(8px);
+      }
+
+      .dot {
+        width: 14px;
+        height: 14px;
+        background: #d46a7e;
+        border-radius: 50%;
+        margin-top: 8px;
+        flex-shrink: 0;
+      }
+
+      .milestone h3 {
+        color: #6d2e46;
+        margin-bottom: 5px;
+      }
+
+      .milestone p {
+        color: #666;
+        font-size: 0.95rem;
+      }
+
+      /* Keep reveal animation consistent */
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: 1s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 768px) {
+        .journey-card {
+          padding: 30px;
+        }
+
+        .milestone {
+          flex-direction: column;
+        }
+      }
+
+      /* ==================================
+   CHAPTER 5 - FUTURE
+================================== */
+
+      .future-section {
+        background: linear-gradient(180deg, #fffaf8 0%, #fff3f7 100%);
+        padding: 150px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* soft glowing background effect */
+      .future-section::before {
+        content: "";
+        position: absolute;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, #ffd1dc, transparent 70%);
+        top: -120px;
+        right: -120px;
+        opacity: 0.4;
+        filter: blur(40px);
+      }
+
+      .future-card {
+        max-width: 850px;
+        margin: 60px auto 0;
+        background: white;
+        padding: 55px;
+        border-radius: 30px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+        text-align: center;
+      }
+
+      .future-card p {
+        font-size: 1.15rem;
+        line-height: 2;
+        color: #555;
+        margin-bottom: 18px;
+      }
+
+      .future-line {
+        font-size: 1.5rem !important;
+        color: #d46a7e !important;
+        font-weight: 600;
+        margin-top: 25px;
+      }
+
+      .future-dreams {
+        max-width: 900px;
+        margin: 80px auto 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .dream {
+        background: white;
+        padding: 18px 25px;
+        border-radius: 50px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        font-size: 1rem;
+        color: #6d2e46;
+        transition: 0.3s ease;
+      }
+
+      .dream:hover {
+        transform: translateY(-6px) scale(1.03);
+        background: #fff0f4;
+      }
+
+      /* keep consistent reveal animation */
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: 1s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 768px) {
+        .future-card {
+          padding: 30px;
+        }
+      }
+
+      /* =========================
+   FINAL CHAPTER
+========================= */
+
+      .final-section {
+        padding: 120px 20px;
+        background: #fff7f5;
+        text-align: center;
+      }
+
+      .chapter-label {
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: #d46a7e;
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+      }
+
+      .chapter-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        color: #6d2e46;
+        margin-bottom: 30px;
+      }
+
+      .envelope {
+        font-size: 3rem;
+        margin-bottom: 20px;
+      }
+
+      /* letter box */
+
+      .letter-box {
+        max-width: 850px;
+        margin: auto;
+        background: white;
+        border-radius: 25px;
+        padding: 50px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+        text-align: left;
+      }
+
+      .letter-box p {
+        font-size: 1.05rem;
+        line-height: 2;
+        margin-bottom: 16px;
+        color: #444;
+      }
+
+      /* highlight line */
+
+      .highlight {
+        font-size: 1.4rem;
+        color: #d46a7e;
+        font-weight: 600;
+        text-align: center;
+      }
+
+      /* signature */
+
+      .signature {
+        margin-top: 35px;
+        text-align: center;
+        font-size: 1.1rem;
+        color: #6d2e46;
+        line-height: 1.8;
+      }
+
+      /* mobile */
+
+      @media (max-width: 768px) {
+        .letter-box {
+          padding: 30px;
+        }
+
+        .letter-box p {
+          font-size: 1rem;
+        }
+      }
+
+      /* no visible controls, just hidden audio */
+      audio {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="glow glow1"></div>
+      <div class="glow glow2"></div>
+
+      <div class="hearts" id="hearts"></div>
+
+      <div class="hero-content">
+        <div class="hero-tag">A Letter From Joseph</div>
+
+        <h1>
+          For
+          <span>Meg ❤️</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          From two strangers in January 2025 to countless memories, laughter,
+          challenges, and love. This is our story.
+        </p>
+
+        <div class="hero-date">January 2025 — Forever</div>
+
+        <a href="#chapter1" class="hero-btn"> Begin Our Story ❤️ </a>
+      </div>
+
+      <div class="scroll-indicator">Scroll Down ↓</div>
+    </section>
+
+    <section id="chapter1" class="chapter">
+      <div class="chapter-container">
+        <div class="chapter-label">Chapter One</div>
+
+        <h2 class="chapter-title">How We Started</h2>
+
+        <div class="story-card reveal">
+          <p>It still feels crazy when I think about how we started.</p>
+
+          <p>
+            Just two random strangers talking online on
+            <strong>Thundr</strong> in January 2025.
+          </p>
+
+          <p>No expectations. No plans. Nothing serious.</p>
+
+          <p>
+            Just conversations that slowly turned into something I never
+            expected.
+          </p>
+
+          <p>
+            At first it was simply passing time. Talking. Laughing. Getting to
+            know someone new.
+          </p>
+
+          <p>
+            Then somehow, without realizing it, you became the person I looked
+            forward to talking to every day.
+          </p>
+
+          <p class="highlight-line">
+            And little by little, you became my favorite part of every day.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span>📱</span>
+            <h3>January 2025</h3>
+            <p>First Conversation</p>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span>💬</span>
+            <h3>Daily Talks</h3>
+            <p>Hours of messages</p>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span>😊</span>
+            <h3>Connection</h3>
+            <p>Getting Closer</p>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span>❤️</span>
+            <h3>Falling</h3>
+            <p>Without Realizing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter2" class="chapter love-section">
+      <div class="chapter-container">
+        <div class="chapter-label">Chapter Two</div>
+
+        <h2 class="chapter-title">What I Love About You</h2>
+
+        <div class="love-grid">
+          <div class="flip-card reveal">
+            <div class="flip-card-inner">
+              <div class="flip-front">
+                ❤️
+                <h3>You Understand Me</h3>
+              </div>
+
+              <div class="flip-back">
+                You see me in ways I can't even see myself sometimes. You
+                understand what I'm feeling even when I struggle to explain it.
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal">
+            <div class="flip-card-inner">
+              <div class="flip-front">
+                😊
+                <h3>Your Smile</h3>
+              </div>
+
+              <div class="flip-back">
+                Your smile always gets me. Especially when your eyes shrink
+                because it's so genuine. It makes everything feel lighter.
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal">
+            <div class="flip-card-inner">
+              <div class="flip-front">
+                🏠
+                <h3>You Feel Like Home</h3>
+              </div>
+
+              <div class="flip-back">
+                There are moments where simply seeing you feels like coming home
+                after a long day. Safe. Familiar. Peaceful.
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal">
+            <div class="flip-card-inner">
+              <div class="flip-front">
+                🤍
+                <h3>You Stayed</h3>
+              </div>
+
+              <div class="flip-back">
+                Even when things were difficult, even when life got heavy, you
+                still chose to stay. And I will always appreciate that.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter3" class="chapter memory-section">
+      <div class="chapter-container">
+        <div class="chapter-label">Chapter Three</div>
+
+        <h2 class="chapter-title">Light Ezekiel</h2>
+
+        <div class="memory-card reveal">
+          <div class="light-orb"></div>
+
+          <p>There are moments in life that stay with us forever.</p>
+
+          <p>Our chapter with <strong>Light Ezekiel</strong> is one of them.</p>
+
+          <p>
+            Even though things didn’t go the way we hoped, the love we felt was
+            real, pure, and deeply meaningful.
+          </p>
+
+          <p>That love didn’t disappear. It became part of us.</p>
+
+          <p class="memory-line">Forever remembered. Forever loved.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter4" class="chapter journey-section">
+      <div class="chapter-container">
+        <div class="chapter-label">Chapter Four</div>
+
+        <h2 class="chapter-title">Everything We've Been Through</h2>
+
+        <div class="journey-card reveal">
+          <p>We’ve been through a lot since the beginning of us.</p>
+
+          <p>
+            Distance. Misunderstandings. Emotional weight. Moments where things
+            felt uncertain.
+          </p>
+
+          <p>
+            There were days where I didn’t know what to say, or how to reach you
+            properly.
+          </p>
+
+          <p>
+            But even through all of that… I still found myself choosing you.
+          </p>
+
+          <p class="journey-line">
+            Not because it was easy. But because it was real.
+          </p>
+        </div>
+
+        <div class="milestones">
+          <div class="milestone reveal">
+            <div class="dot"></div>
+            <h3>Distance</h3>
+            <p>Learning how to stay connected anyway</p>
+          </div>
+
+          <div class="milestone reveal">
+            <div class="dot"></div>
+            <h3>Misunderstandings</h3>
+            <p>Moments that tested us</p>
+          </div>
+
+          <div class="milestone reveal">
+            <div class="dot"></div>
+            <h3>Struggles</h3>
+            <p>Emotional weight we carried together</p>
+          </div>
+
+          <div class="milestone reveal">
+            <div class="dot"></div>
+            <h3>Choosing Each Other</h3>
+            <p>Even when it was difficult</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter5" class="chapter future-section">
+      <div class="chapter-container">
+        <div class="chapter-label">Chapter Five</div>
+
+        <h2 class="chapter-title">The Future</h2>
+
+        <div class="future-card reveal">
+          <p>When I think about the future, I don’t see something perfect.</p>
+
+          <p>I don’t see a flawless story or an easy path ahead.</p>
+
+          <p>I just see you.</p>
+
+          <p class="future-line">And somehow, that feels enough.</p>
+
+          <p>
+            I see us walking together through ordinary days, holding hands
+            without distance between us.
+          </p>
+
+          <p>
+            Talking face to face instead of through screens. Laughing about
+            small things. Sitting in silence without it feeling heavy.
+          </p>
+
+          <p>Building something real, slowly, step by step.</p>
+        </div>
+
+        <div class="future-dreams">
+          <div class="dream reveal">🌙 Walking beside you</div>
+          <div class="dream reveal">🤍 Holding your hand</div>
+          <div class="dream reveal">☕ Quiet mornings together</div>
+          <div class="dream reveal">🌿 Growing slowly, but together</div>
+          <div class="dream reveal">✨ A life we build, not rush</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="final" class="final-section">
+      <div class="chapter-label">Final Chapter</div>
+
+      <h2 class="chapter-title">A Letter For You</h2>
+
+      <div class="envelope">💌</div>
+
+      <div class="letter-box" id="letterBox">
+        <p>Hey love, Meg,</p>
+
+        <p>
+          I’ve been trying to put into words what I feel for you, and honestly,
+          nothing ever feels enough. So I’ll just say it the way it is in my
+          heart, without trying to make it perfect.
+        </p>
+
+        <p>
+          It still feels crazy when I think about how we started. Just two
+          random strangers talking online on Thundr in January 2025. No
+          expectations, no plans, nothing serious. Just conversations that
+          slowly turned into something I didn’t even realize I was already
+          falling into.
+        </p>
+
+        <p>
+          At first, it was just passing time. Talking, laughing, getting to know
+          someone new. But then it became something I started looking forward to
+          every day. And slowly, without me noticing, you became the person I
+          wanted to talk to the most. The person I didn’t want my day to end
+          without hearing from.
+        </p>
+
+        <p>
+          And somehow, without even noticing it, you became my favorite part of
+          every day.
+        </p>
+
+        <p>
+          There’s so many things I love about you, but one thing I always come
+          back to is how you understand me. You see me in a way I can’t even see
+          myself sometimes. You know what I feel even when I don’t say it
+          properly. You know when something is wrong even when I try to hide it.
+          And that kind of connection is something I never thought I’d find in
+          anyone.
+        </p>
+
+        <p>
+          And your smile, especially when your eyes shrink because it’s so
+          genuine, it always gets me. It’s such a simple thing, but for me it
+          feels like home. Like everything slows down and feels lighter when I
+          see it. There are moments where I don’t even realize I’m already
+          smiling just because you smiled.
+        </p>
+
+        <p>
+          What I love most though is not just who you are, but how you are with
+          me. You stayed. Even on days when things were heavy, even when it was
+          easier to walk away, you still chose to be there. And that means more
+          to me than I can ever properly explain. You didn’t just love me in the
+          easy moments, you stayed through the hard ones too.
+        </p>
+
+        <p>And I notice that. I always do.</p>
+
+        <p>
+          And I’ll never forget everything we went through last April. The
+          moment we found out we were pregnant with our baby, Light Ezekiel, and
+          everything that came after. That chapter of our lives will always mean
+          something deeply special to me. It wasn’t just a moment, it felt like
+          a different kind of love that we experienced together. A love that
+          felt real and pure in a way I can’t even fully explain.
+        </p>
+
+        <p>
+          Even though things didn’t go the way we hoped, I want you to know I
+          still carry our baby in my heart. That love didn’t disappear. It
+          became part of me, part of us, part of our story that I will never
+          forget.
+        </p>
+
+        <p>
+          We made a hard decision on April 29 to let go because we knew we
+          weren’t ready yet. It wasn’t easy for either of us. It was painful,
+          confusing, and heavy in ways that are hard to put into words. But even
+          in that moment, I felt how much we loved our baby and how much we
+          cared for each other through it all. That kind of love doesn’t just
+          fade. It stays, even in silence.
+        </p>
+
+        <p>
+          And maybe that’s one of the things I admire about us too, Meg. Even
+          through pain, even through confusion, we didn’t stop caring. We didn’t
+          stop loving. We just tried to survive what we didn’t know how to
+          handle yet.
+        </p>
+
+        <p>
+          We’ve been through a lot since then. Emotional baggage, distance,
+          misunderstandings, moments where we both struggled in ways we didn’t
+          know how to fix. There were days where things felt uncertain, where I
+          didn’t even know what to say or how to reach you properly. But even
+          with all of that, I still find myself choosing you. Still finding my
+          way back to you.
+        </p>
+
+        <p>
+          Because Meg, you changed me. You didn’t just come into my life, you
+          shaped it. You made me better in ways I didn’t think I needed to
+          change. More patient, more aware, more real, more honest, more me. You
+          helped me see parts of myself I ignored before.
+        </p>
+
+        <p>And I don’t take that lightly.</p>
+
+        <p>
+          And I miss you in ways I can’t even properly describe. It’s not just
+          missing your presence, it’s missing the way everything feels right
+          when you’re around. The conversations, the comfort, the laughter, even
+          the silence we share. Everything just feels different when you’re not
+          there. Like something familiar is missing from my day no matter how
+          busy I am.
+        </p>
+
+        <p>
+          When I think about the future, I don’t see something perfect. I just
+          see you. I see us growing, learning, and slowly finding our way to
+          each other no matter how long it takes. I’m not rushing it, I’m not
+          forcing anything, I just know I want you there in it. I want us to
+          build something real, something stronger than what we’ve already been
+          through.
+        </p>
+
+        <p>
+          Simple things too. Just being able to walk with you, talk to you face
+          to face, hold your hand without distance in between, and just live
+          moments with you that don’t feel temporary anymore.
+        </p>
+
+        <p>
+          And I want you to know this clearly, I’m not perfect, and I know I’ve
+          hurt you or failed you at times. But I’m not writing this to pretend
+          those things didn’t happen. I’m writing this because I want to grow
+          with you, not away from you. I want to fix what needs to be fixed. I
+          want to be better for you and for us.
+        </p>
+
+        <p>
+          So if this is the first time I’m saying it like this, then I want it
+          to be real and honest, not just words to sound good, but words that
+          come from everything we’ve been through.
+        </p>
+
+        <p class="highlight">I love you, Meg.</p>
+
+        <p>
+          Not just in words, but in every memory we made, every struggle we
+          faced, every quiet moment, every painful moment, and every future I
+          still hope we get to build together. And no matter what happens, a
+          part of me will always choose you.
+        </p>
+
+        <p class="signature">
+          Always.<br /><br />
+          Joseph
+        </p>
+      </div>
+    </section>
+
+    <audio id="bgMusic" autoplay loop>
+      <source src="assets/audio.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script>
+      /* Floating Hearts */
+
+      const heartsContainer = document.getElementById("hearts");
+
+      for (let i = 0; i < 25; i++) {
+        const heart = document.createElement("span");
+
+        heart.classList.add("heart");
+
+        heart.innerHTML = "❤";
+
+        heart.style.left = Math.random() * 100 + "%";
+
+        heart.style.fontSize = Math.random() * 25 + 12 + "px";
+
+        heart.style.animationDuration = Math.random() * 12 + 8 + "s";
+
+        heart.style.animationDelay = Math.random() * 8 + "s";
+
+        heartsContainer.appendChild(heart);
+      }
+
+      /* Scroll Reveal */
+
+      const reveals = document.querySelectorAll(".reveal");
+
+      function revealElements() {
+        reveals.forEach((element) => {
+          const top = element.getBoundingClientRect().top;
+
+          const visible = window.innerHeight - 100;
+
+          if (top < visible) {
+            element.classList.add("active");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealElements);
+
+      revealElements();
+
+      /* Mobile Card Flip */
+
+      document.querySelectorAll(".flip-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          card.classList.toggle("active-card");
+        });
+      });
+
+      /* subtle entrance only */
+
+      window.addEventListener("load", () => {
+        const box = document.getElementById("letterBox");
+
+        box.style.opacity = 0;
+        box.style.transform = "translateY(20px)";
+
+        setTimeout(() => {
+          box.style.transition = "1.2s ease";
+          box.style.opacity = 1;
+          box.style.transform = "translateY(0)";
+        }, 200);
+      });
+
+      const music = document.getElementById("bgMusic");
+
+      // -----------------------------
+      // BASE SETTINGS
+      // -----------------------------
+      music.volume = 0;
+
+      // Try autoplay on load
+      window.addEventListener("load", () => {
+        const playPromise = music.play();
+
+        if (playPromise !== undefined) {
+          playPromise
+            .then(() => {
+              fadeInMusic(0.6); // main volume cap
+            })
+            .catch(() => {
+              // Autoplay blocked — wait for first interaction
+              document.addEventListener("click", startOnInteraction, {
+                once: true,
+              });
+            });
+        }
+      });
+
+      // fallback start
+      function startOnInteraction() {
+        music.play().then(() => {
+          fadeInMusic(0.6);
+        });
+      }
+
+      // -----------------------------
+      // FADE IN FUNCTION
+      // -----------------------------
+      function fadeInMusic(targetVolume = 0.6) {
+        let vol = 0;
+
+        const fade = setInterval(() => {
+          if (vol < targetVolume) {
+            vol += 0.02;
+            music.volume = vol;
+          } else {
+            clearInterval(fade);
+          }
+        }, 100);
+      }
+
+      // -----------------------------
+      // CHAPTER MOOD CONTROL (optional hooks)
+      // -----------------------------
+      // Call these when user reaches sections
+
+      function setMoodSoft() {
+        // calm / early chapters
+        fadeToVolume(0.4);
+      }
+
+      function setMoodNormal() {
+        // default
+        fadeToVolume(0.6);
+      }
+
+      function setMoodEmotional() {
+        // final chapters
+        fadeToVolume(0.3);
+      }
+
+      // smooth volume transition
+      function fadeToVolume(target) {
+        let step = music.volume < target ? 0.01 : -0.01;
+
+        const adjust = setInterval(() => {
+          if (Math.abs(music.volume - target) < 0.02) {
+            music.volume = target;
+            clearInterval(adjust);
+          } else {
+            music.volume += step;
+          }
+        }, 80);
+      }
+
+      // -----------------------------
+      // HEARTBEAT EFFECT (optional)
+      // -----------------------------
+      function heartbeatEffect(times = 3) {
+        let count = 0;
+
+        const beat = setInterval(() => {
+          music.volume = 0.8;
+
+          setTimeout(() => {
+            music.volume = 0.4;
+          }, 150);
+
+          count++;
+          if (count >= times) clearInterval(beat);
+        }, 600);
+      }
+
+      // -----------------------------
+      // FINAL LETTER SOFT MODE
+      // -----------------------------
+      // Call this when final section loads
+
+      function finalLetterMode() {
+        fadeToVolume(0.25);
+      }
+
+      //   /* Envelope Open Interaction */
+
+      //   const envelope = document.getElementById("envelope");
+      //   const finalSection = document.querySelector(".final-section");
+
+      //   envelope.addEventListener("click", () => {
+      //     envelope.classList.toggle("open");
+      //     finalSection.classList.toggle("dim");
+      //   });
+    </script>
+  </body>
+</html>
